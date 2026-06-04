@@ -1,0 +1,52 @@
+﻿@model List<Game>
+
+
+
+
+
+
+
+
+<div class="col-lg-6 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Basic Table</h4>
+            <p class="card-description">
+                Add class <code>.table</code>
+            </p>
+            <div class="table-responsive">
+                <table class="table">
+                    <thead>
+                        <a asp-action="Create" class="btn btn-primary">Create</a>
+                        <tr>
+                            <th>Name</th>
+                            <th>Description</th>
+                            <th>Price</th>
+                            <th>OldPrice</th>
+                            <th>Image</th>
+                            <th>Functions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (Game game in Model)
+                        {
+                            <tr>
+                                <td>@game.Name</td>
+                                <td>@game.Description</td>
+                                <td>@game.Price</td>
+                                <td>@game.OldPrice</td>
+                                <td><img src="~/assets/images/@game.Image" alt="@game.Name"></td>
+                                <td>
+
+                                    <a asp-action="Update"   asp-route-id="@game.Id"   class="btn btn-primary" >Update</a>
+                                    <a asp-action="Detail" asp-route-id="@game.Id" class="btn btn-primary">Detail</a>
+                                    <a asp-action="Delete" asp-route-id="@game.Id" class="btn btn-primary">Delete</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,619 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081901_createuserssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealSimulation4\\Migrations\\20260604081901_createuserssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081657_createuserssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealSimulation4\\Migrations\\20260604081657_createuserssss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081240_createusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealSimulation4\\Migrations\\20260604081240_createusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\game\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\game\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\game\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\game\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\game\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\models\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\viewmodels\\game\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\viewmodels\\game\\updatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\viewmodels\\game\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\viewmodels\\game\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\utilities\\extentions\\filevalidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\utilities\\extentions\\filevalidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|c:\\users\\cff\\desktop\\bilet 8\\realsimulation4\\realsimulation4\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67CA5F27-16A2-4B4A-B2AD-C82C7B4D67D7}|RealSimulation4\\RealSimulation4.csproj|solutionrelative:realsimulation4\\utilities\\enums\\filesize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604052428_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RealSimulation4\\Migrations\\20260604052428_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Utilities\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Enums\\UserRole.cs",
+              "RelativeToolTip": "RealSimulation4\\Utilities\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:37:41.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAACnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T08:24:43.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\ViewModels\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeToolTip": "RealSimulation4\\ViewModels\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:24:09.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260604081901_createuserssss.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081901_createuserssss.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Migrations\\20260604081901_createuserssss.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081901_createuserssss.cs",
+              "RelativeToolTip": "RealSimulation4\\Migrations\\20260604081901_createuserssss.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:19:01.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwB0AAACZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T07:41:03.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "RealSimulation4\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:49:11.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\ViewModels\\Account\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeToolTip": "RealSimulation4\\ViewModels\\Account\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:38:35.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:31:41.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Controllers\\GameController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Controllers\\GameController.cs",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Controllers\\GameController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:31:57.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Update.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T07:04:04.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\AppUser.cs",
+              "RelativeToolTip": "RealSimulation4\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T07:33:41.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Controllers\\GameController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\GameController.cs",
+              "RelativeToolTip": "RealSimulation4\\Controllers\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:02:06.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:02:40.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T07:03:42.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260604081657_createuserssss.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081657_createuserssss.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Migrations\\20260604081657_createuserssss.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081657_createuserssss.cs",
+              "RelativeToolTip": "RealSimulation4\\Migrations\\20260604081657_createuserssss.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:16:58.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Program.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Program.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Program.cs",
+              "RelativeToolTip": "RealSimulation4\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:02:50.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\appsettings.json",
+              "RelativeDocumentMoniker": "RealSimulation4\\appsettings.json",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\appsettings.json",
+              "RelativeToolTip": "RealSimulation4\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-04T05:15:18.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260604081240_createusers.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081240_createusers.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Migrations\\20260604081240_createusers.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604081240_createusers.cs",
+              "RelativeToolTip": "RealSimulation4\\Migrations\\20260604081240_createusers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T08:12:40.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:37:10.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "RealSimulation4\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:01:09.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Game\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T06:51:43.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAtwGMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:37:04.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\Game.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Models\\Game.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\Game.cs",
+              "RelativeToolTip": "RealSimulation4\\Models\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:01:36.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:36:49.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UpdateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Game\\UpdateVM.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\ViewModels\\Game\\UpdateVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Game\\UpdateVM.cs",
+              "RelativeToolTip": "RealSimulation4\\ViewModels\\Game\\UpdateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T06:10:44.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Game\\CreateVM.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\ViewModels\\Game\\CreateVM.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ViewModels\\Game\\CreateVM.cs",
+              "RelativeToolTip": "RealSimulation4\\ViewModels\\Game\\CreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:35:15.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "RealSimulation4\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:12:05.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "RealSimulation4\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:01:47.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAD4v18AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:02:35.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:36:25.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "RealSimulation4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "RealSimulation4\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-04T05:35:57.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FileValidate.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Extentions\\FileValidate.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Utilities\\Extentions\\FileValidate.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Extentions\\FileValidate.cs",
+              "RelativeToolTip": "RealSimulation4\\Utilities\\Extentions\\FileValidate.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:29:47.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "RealSimulation4\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "RealSimulation4\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-06-04T05:30:52.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "RealSimulation4\\Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:29:19.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260604052428_init.cs",
+              "DocumentMoniker": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604052428_init.cs",
+              "RelativeDocumentMoniker": "RealSimulation4\\Migrations\\20260604052428_init.cs",
+              "ToolTip": "C:\\Users\\Cff\\Desktop\\Bilet 8\\RealSimulation4\\RealSimulation4\\Migrations\\20260604052428_init.cs",
+              "RelativeToolTip": "RealSimulation4\\Migrations\\20260604052428_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T05:24:28.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
